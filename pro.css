@@ -1,0 +1,70 @@
+body{
+    background-color: rgb(164, 119, 171);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.hola{
+    background-color: white;
+    border-radius: 40px;
+    width: 600px;
+    height: 400px;
+    text-align: center;
+    border: 2px solid black;
+}
+
+.hola img{
+    width: 300px;
+    height: 200px;
+    display: block;
+    margin: 20px auto;   /* Centra horizontalmente */
+    border-radius: 50px;
+    object-fit: cover;
+}
+
+h1{
+    color: rgb(244, 145, 246);              /* Color del texto */
+    font-size: 40px;           /* Tamaño */
+    font-family: Arial, sans-serif; /* Tipo de letra */
+    font-weight: bold;         /* Negrita */
+    text-align: center;        /* Centrado */
+}
+
+h2{
+    color: #00BFFF;            /* Azul claro */
+    font-size: 24px;
+    font-family: Verdana, sans-serif;
+    font-weight: normal;
+    text-align: center;
+}
+
+#estrellas{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.estrella{
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    background: white;
+    border-radius: 50%;
+    animation: caer linear forwards;
+}
+
+@keyframes caer{
+    from{
+        transform: translateY(-10px);
+        opacity: 1;
+    }
+
+    to{
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+}
